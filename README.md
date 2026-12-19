@@ -1,3 +1,3 @@
 # ensae-reproductibilite.github.io
 
-Portail point d'entrée du cours https://ensae-reproductibilite.github.io/
+Redirige https://ensae-reproductibilite.github.io/ vers https://ensae-reproductibilite.github.io/website/
